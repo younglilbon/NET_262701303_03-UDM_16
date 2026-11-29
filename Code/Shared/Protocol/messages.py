@@ -124,4 +124,7 @@ def decode_message(payload: bytes) -> dict[str, Any]:
         raise ProtocolError("INVALID_JSON", f"Malformed JSON payload: {exc.msg}.") from exc
     if not isinstance(message, dict) or not isinstance(message.get("type"), str) or not message["type"].strip():
         raise ProtocolError("INVALID_MESSAGE", "Protocol message must be a JSON object with a string 'type'.")
+    message_type = message["type"]
+    if message_type not in CLIENT_MESSAGE_TYPES | SERVER_MESSAGE_TYPES:
+        raise ProtocolError("UNKNOWN_MESSAGE", f"Unknown message type: {message_type}")
     return message

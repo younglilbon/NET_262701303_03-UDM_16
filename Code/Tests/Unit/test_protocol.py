@@ -73,7 +73,7 @@ class TestProtocol(unittest.TestCase):
             "CREATE_ROOM",
             "JOIN_ROOM",
             "LEAVE_ROOM",
-            "ROOM_CREATE",
+            "ROOM_LIST",
             "ROOM_JOINED",
             "ROOM_LEFT",
             "START_MATCH",
