@@ -14322,5 +14322,2480 @@
       }
     ],
     "reason": "RESIGN"
+  },
+  {
+    "room_id": "6AD1F5",
+    "match_id": "7fe5d53bcc4d49f0ab2485f7c045ea1c",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090000",
+      "O": "PF2O07090000"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090000",
+      "loser_id": "PF2O07090000",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090000",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "99CF08",
+    "match_id": "6b19ca9b5aef400f9de5e4cebfbd31b5",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090001",
+      "O": "PF2O07090001"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090001",
+      "loser_id": "PF2X07090001",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090001",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "4BC3F9",
+    "match_id": "a70da0eaa6084b9fa702a191b3d7605d",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090002",
+      "O": "PF2O07090002"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090002",
+      "loser_id": "PF2X07090002",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090002",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "1BF56F",
+    "match_id": "c1e324104466454c8f0616194978045b",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090005",
+      "O": "PF2O07090005"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090005",
+      "loser_id": "PF2O07090005",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090005",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "06E731",
+    "match_id": "19aabb7169b04c0588b905b2b047627f",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090003",
+      "O": "PF2O07090003"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090003",
+      "loser_id": "PF2O07090003",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090003",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "7BA602",
+    "match_id": "c6a242ab5751410699d60433881dded5",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090004",
+      "O": "PF2O07090004"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090004",
+      "loser_id": "PF2X07090004",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090004",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "D12A1B",
+    "match_id": "a19e194dc3a34c18a6665a2583235453",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090007",
+      "O": "PF2O07090007"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090007",
+      "loser_id": "PF2X07090007",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090007",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "B89DCA",
+    "match_id": "04f092b57c434e8c89fb5bea03eafcbd",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090008",
+      "O": "PF2O07090008"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090008",
+      "loser_id": "PF2X07090008",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090008",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "E15EF5",
+    "match_id": "b66c7f5ccafb4c188ccfc48c14e5a4b4",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090006",
+      "O": "PF2O07090006"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090006",
+      "loser_id": "PF2O07090006",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090006",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "31E4FF",
+    "match_id": "39e34d18c4c3459086a9cf08eba48e8f",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090011",
+      "O": "PF2O07090011"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090011",
+      "loser_id": "PF2X07090011",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090011",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "D711F7",
+    "match_id": "9a083f13dd8d448aba29450b193a97e3",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090009",
+      "O": "PF2O07090009"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090009",
+      "loser_id": "PF2X07090009",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090009",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "B6ECAE",
+    "match_id": "ccbed1d6f706469b8a1cacc6fd47b88f",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090010",
+      "O": "PF2O07090010"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090010",
+      "loser_id": "PF2O07090010",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090010",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "1A76E5",
+    "match_id": "475e6a2a0dc94b30adf11125a217ed82",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090012",
+      "O": "PF2O07090012"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090012",
+      "loser_id": "PF2O07090012",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090012",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "83B6C7",
+    "match_id": "f2ba7a4d919641678ee42445be415aa3",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090013",
+      "O": "PF2O07090013"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090013",
+      "loser_id": "PF2X07090013",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090013",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "702D61",
+    "match_id": "2650bb23eab246bf989c09dfe74e7a01",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090017",
+      "O": "PF2O07090017"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090017",
+      "loser_id": "PF2X07090017",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090017",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "6B7748",
+    "match_id": "1f5e645be2af48179ac59c63bb8a8caf",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090015",
+      "O": "PF2O07090015"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090015",
+      "loser_id": "PF2O07090015",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090015",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "20649F",
+    "match_id": "ae65a721d04640d4854fab0a3dfc3744",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090016",
+      "O": "PF2O07090016"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090016",
+      "loser_id": "PF2O07090016",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090016",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "748E90",
+    "match_id": "58fa883c8d7b49cd8a11143a6d1fffd4",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090014",
+      "O": "PF2O07090014"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090014",
+      "loser_id": "PF2O07090014",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090014",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "9C0B8A",
+    "match_id": "4c248ac07e37475e93eaef79fbc69a29",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090021",
+      "O": "PF2O07090021"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090021",
+      "loser_id": "PF2O07090021",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090021",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "AA9498",
+    "match_id": "b5ed290364bc49ec8a9484a1610f6115",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090018",
+      "O": "PF2O07090018"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090018",
+      "loser_id": "PF2O07090018",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090018",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "B2A539",
+    "match_id": "441df0db01f4489089ca349fe6c6d4c6",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090019",
+      "O": "PF2O07090019"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090019",
+      "loser_id": "PF2O07090019",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090019",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "A9B008",
+    "match_id": "f6c0224c289946a39444df3d78cf549d",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090020",
+      "O": "PF2O07090020"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090020",
+      "loser_id": "PF2X07090020",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090020",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "CEBB9C",
+    "match_id": "cd379ee4baac4b6d82bd65e4716b2a8d",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090022",
+      "O": "PF2O07090022"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090022",
+      "loser_id": "PF2X07090022",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090022",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "9656D5",
+    "match_id": "d6f0fffde4644dd6a58be1ee37ec3142",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090029",
+      "O": "PF2O07090029"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090029",
+      "loser_id": "PF2X07090029",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090029",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "43639B",
+    "match_id": "389c1848c0fd46e79a452b28667f86af",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090026",
+      "O": "PF2O07090026"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090026",
+      "loser_id": "PF2X07090026",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090026",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "49A8B2",
+    "match_id": "6ad4bb3be25d459eaf91bd48ada4abc5",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090023",
+      "O": "PF2O07090023"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090023",
+      "loser_id": "PF2O07090023",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090023",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "6F79B0",
+    "match_id": "d71d470a3a1342efac3d6e6a4039b620",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090030",
+      "O": "PF2O07090030"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090030",
+      "loser_id": "PF2O07090030",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090030",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "895FF9",
+    "match_id": "e86e935574cd46d593eda70dadefad70",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090025",
+      "O": "PF2O07090025"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090025",
+      "loser_id": "PF2O07090025",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090025",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "F664BD",
+    "match_id": "9da685531deb4d47a5a087fa59ebf99b",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090024",
+      "O": "PF2O07090024"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090024",
+      "loser_id": "PF2X07090024",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090024",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:08"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "AD3D38",
+    "match_id": "0963e8def6c04babada461ccdc6ccfea",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090028",
+      "O": "PF2O07090028"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090028",
+      "loser_id": "PF2X07090028",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090028",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "DA3FD8",
+    "match_id": "339e3772b5014f9e95d21bf6f42d66ce",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090034",
+      "O": "PF2O07090034"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090034",
+      "loser_id": "PF2O07090034",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090034",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "5CA5CB",
+    "match_id": "8d635550a816455181e111b851a04d5b",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090032",
+      "O": "PF2O07090032"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090032",
+      "loser_id": "PF2O07090032",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090032",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "F7E53D",
+    "match_id": "c4c4dd6915604e1ebc6a7cbee1190a6d",
+    "start_time": "2026-11-28 22:22:08",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090027",
+      "O": "PF2O07090027"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090027",
+      "loser_id": "PF2X07090027",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090027",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "82A300",
+    "match_id": "345606ad506943a18926d2ea5b5a9c77",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090031",
+      "O": "PF2O07090031"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090031",
+      "loser_id": "PF2X07090031",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090031",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "068D72",
+    "match_id": "b4025a6a88774c3fbfeb18b7db8b5021",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090033",
+      "O": "PF2O07090033"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090033",
+      "loser_id": "PF2X07090033",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090033",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "C72590",
+    "match_id": "82b6a30bf1b7432b9f6d48c3f509e781",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090035",
+      "O": "PF2O07090035"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090035",
+      "loser_id": "PF2X07090035",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090035",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "E04183",
+    "match_id": "f8d55f236c18436bbc64f5645951d7f1",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090041",
+      "O": "PF2O07090041"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090041",
+      "loser_id": "PF2X07090041",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090041",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "E2EE33",
+    "match_id": "1969c89b05ee490c9fd3428827d3f1c5",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090036",
+      "O": "PF2O07090036"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090036",
+      "loser_id": "PF2X07090036",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090036",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "64AC93",
+    "match_id": "6712870d1b67458a83fb7fe0beab8b20",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090037",
+      "O": "PF2O07090037"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090037",
+      "loser_id": "PF2O07090037",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090037",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "92A62D",
+    "match_id": "618d67eacd314a47b75a54360b46d2be",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090040",
+      "O": "PF2O07090040"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090040",
+      "loser_id": "PF2X07090040",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090040",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "D3F41D",
+    "match_id": "2126dbce49bc4c138c20bf0577f3bd1e",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090039",
+      "O": "PF2O07090039"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090039",
+      "loser_id": "PF2X07090039",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090039",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "77BAB1",
+    "match_id": "11e519b375bb42c2b8286a8a20102c44",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090038",
+      "O": "PF2O07090038"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090038",
+      "loser_id": "PF2X07090038",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090038",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "CA4D2C",
+    "match_id": "3ff2a3a6f0bc47719eafba8420300a53",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090049",
+      "O": "PF2O07090049"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090049",
+      "loser_id": "PF2O07090049",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090049",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "AFE32A",
+    "match_id": "64cf2ac0363a4e4f95f66debb4d2e834",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090042",
+      "O": "PF2O07090042"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090042",
+      "loser_id": "PF2X07090042",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090042",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "0D8E33",
+    "match_id": "9c96ad6ce5104099a977ca79f789000d",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090046",
+      "O": "PF2O07090046"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090046",
+      "loser_id": "PF2X07090046",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090046",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "B85870",
+    "match_id": "9962db54c33640a88a4e3b5a9e13f0fa",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090043",
+      "O": "PF2O07090043"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090043",
+      "loser_id": "PF2O07090043",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090043",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "CCF803",
+    "match_id": "7cfe0f3ed3a541dea344f194911f072f",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090044",
+      "O": "PF2O07090044"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090044",
+      "loser_id": "PF2X07090044",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090044",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "D03B40",
+    "match_id": "c169f54988d942c9bc110cbc9023862f",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090045",
+      "O": "PF2O07090045"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090045",
+      "loser_id": "PF2O07090045",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090045",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "F8F26E",
+    "match_id": "99c63b17222d4ee7a4dd809147774629",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090048",
+      "O": "PF2O07090048"
+    },
+    "winner": "O",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2O07090048",
+      "loser_id": "PF2X07090048",
+      "winner_symbol": "O",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090048",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "EF3BA9",
+    "match_id": "041392b98aa3444ea9b2d2e5d5d59722",
+    "start_time": "2026-11-28 22:22:09",
+    "end_time": "2026-11-28 22:22:12",
+    "players": {
+      "X": "PF2X07090047",
+      "O": "PF2O07090047"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "RESIGN",
+      "winner_id": "PF2X07090047",
+      "loser_id": "PF2O07090047",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 1
+    },
+    "total_moves": 1,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF2X07090047",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:22:09"
+      }
+    ],
+    "reason": "RESIGN"
+  },
+  {
+    "room_id": "5587AA",
+    "match_id": "c09bf463941649808e749222379484ef",
+    "start_time": "2026-11-28 22:21:39",
+    "end_time": "2026-11-28 22:22:39",
+    "players": {
+      "X": "PF01_PlayerX",
+      "O": "PF01_PlayerO"
+    },
+    "winner": "X",
+    "result": {
+      "outcome": "WIN",
+      "is_draw": false,
+      "reason": "DISCONNECT",
+      "winner_id": "PF01_PlayerX",
+      "loser_id": "PF01_PlayerO",
+      "winner_symbol": "X",
+      "winning_line": [],
+      "total_moves": 100
+    },
+    "total_moves": 100,
+    "moves": [
+      {
+        "move_number": 1,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 2,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 3,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 4,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 5,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 6,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 7,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 8,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 9,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 10,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 11,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 12,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 13,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 14,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 0,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 15,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 0,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 16,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 17,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 18,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 19,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 20,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 21,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 22,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 23,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 24,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 25,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 26,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 27,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 28,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 29,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 1,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 30,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 1,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 31,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 32,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 33,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 34,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 35,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 36,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 37,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 38,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 39,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 40,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 41,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 42,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 43,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 44,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 2,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 45,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 2,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 46,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 47,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 48,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 49,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 50,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 51,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 52,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 53,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 54,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 55,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 56,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 57,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 58,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 59,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 3,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 60,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 3,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 61,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 62,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 63,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 64,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 65,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 66,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 67,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 68,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 69,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 70,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 71,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 72,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 73,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 4,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 74,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 75,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 76,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 4,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 77,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 78,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 79,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 80,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 81,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 82,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 83,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 84,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 85,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 9,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 86,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 10,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 87,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 11,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 88,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 12,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 89,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 5,
+        "col": 13,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 90,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 5,
+        "col": 14,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 91,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 6,
+        "col": 0,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 92,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 6,
+        "col": 1,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 93,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 6,
+        "col": 2,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 94,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 6,
+        "col": 3,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 95,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 6,
+        "col": 4,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 96,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 6,
+        "col": 5,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 97,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 6,
+        "col": 6,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 98,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 6,
+        "col": 7,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 99,
+        "player": "PF01_PlayerX",
+        "symbol": "X",
+        "row": 6,
+        "col": 8,
+        "timestamp": "22:21:39"
+      },
+      {
+        "move_number": 100,
+        "player": "PF01_PlayerO",
+        "symbol": "O",
+        "row": 6,
+        "col": 9,
+        "timestamp": "22:21:39"
+      }
+    ],
+    "reason": "DISCONNECT"
   }
 ]
