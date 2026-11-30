@@ -15,7 +15,6 @@ from .timer import DEFAULT_TURN_TIME_LIMIT, TurnTimer
 
 
 class GameEngine:
-    """Bộ xử lý luật chơi Caro độc lập với GUI và mạng."""
 
     DIRECTIONS = DIRECTIONS
 
@@ -33,9 +32,7 @@ class GameEngine:
         self.moves: List[Move] = []
         self.match_result: Optional[GameResult] = None
 
-    # ---------- Vòng đời ván đấu ----------
     def start(self, player_x: str, player_o: str) -> None:
-        """Khởi tạo ván mới: bàn trống, X luôn đi trước, bắt đầu đồng hồ lượt."""
         if not player_x or not player_o or player_x == player_o:
             raise ValueError("Cần hai người chơi hợp lệ và khác nhau cho X và O.")
         self.players = {"X": player_x, "O": player_o}
@@ -63,29 +60,28 @@ class GameEngine:
             return Symbol.O
         return None
 
-    # ---------- Kiểm tra & thực hiện nước đi ----------
     def validate_move(self, player_id: str, row: Any, col: Any) -> MoveOutcome:
         if self.status is GameStatus.WAITING:
             return MoveOutcome(
-                False, MoveCode.GAME_NOT_STARTED, "Trận đấu chưa bắt đầu."
+                False, MoveCode.GAME_NOT_STARTED, 
             )
         if self.status is GameStatus.PAUSED:
             return MoveOutcome(
-                False, MoveCode.GAME_PAUSED, "Trận đấu đang tạm dừng chờ kết nối lại."
+                False, MoveCode.GAME_PAUSED, 
             )
         if self.status is GameStatus.FINISHED:
             return MoveOutcome(
-                False, MoveCode.GAME_OVER, "Trận đấu đã kết thúc."
+                False, MoveCode.GAME_OVER,
             )
 
         role = self.player_symbol(player_id)
         if role is None:
             return MoveOutcome(
-                False, MoveCode.NOT_A_PLAYER, "Bạn không phải người chơi trong trận."
+                False, MoveCode.NOT_A_PLAYER, 
             )
         if role is not self.current_turn:
             return MoveOutcome(
-                False, MoveCode.NOT_YOUR_TURN, "Chưa đến lượt của bạn."
+                False, MoveCode.NOT_YOUR_TURN,
             )
         if (
             not Board.is_valid_coord_type(row)
@@ -94,7 +90,6 @@ class GameEngine:
             return MoveOutcome(
                 False,
                 MoveCode.INVALID_TYPE,
-                "Tọa độ row và col phải là số nguyên (không chấp nhận bool).",
             )
         if not self.board.in_bounds(row, col):
             return MoveOutcome(
@@ -127,7 +122,6 @@ class GameEngine:
         )
         self.moves.append(move)
 
-        # Kiểm tra thắng trước khi kiểm tra đầy bàn theo mục 2.
         line = self.board.winning_line(row, col, role)
         if line:
             self.status = GameStatus.FINISHED
@@ -162,7 +156,6 @@ class GameEngine:
             return MoveOutcome(
                 True,
                 MoveCode.OK,
-                "Hòa do bàn cờ đã đầy.",
                 move=move,
                 result=game_result,
                 next_turn=None,
@@ -190,7 +183,7 @@ class GameEngine:
         winner_symbol: Optional[Union[Symbol, str]],
         reason: Union[EndReason, str],
     ) -> GameResult:
-        """Chốt kết quả trận đấu tối đa một lần."""
+       
         if self.match_result is not None:
             return self.match_result
         end_reason = reason if isinstance(reason, EndReason) else EndReason(reason)
@@ -212,7 +205,7 @@ class GameEngine:
         )
         return self.match_result
 
-    # ---------- Hàm thuần / tương thích trực tiếp ----------
+   
     @classmethod
     def winning_line(
         cls, board: List[List[str]], row: int, col: int, symbol: str
