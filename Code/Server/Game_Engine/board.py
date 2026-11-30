@@ -8,7 +8,6 @@ DIRECTIONS: Tuple[Tuple[int, int], ...] = ((1, 0), (0, 1), (1, 1), (1, -1))
 
 
 class Board:
-    """Bàn cờ Caro 2 chiều độc lập với giao diện."""
 
     def __init__(self, size: int = DEFAULT_BOARD_SIZE) -> None:
         if not isinstance(size, int) or isinstance(size, bool) or size < 5:
@@ -52,7 +51,6 @@ class Board:
         return all(cell != EMPTY_CELL for row in self._grid for cell in row)
 
     def to_matrix(self) -> List[List[str]]:
-        """Trả về bản sao độc lập dạng list[list[str]]."""
         return [row[:] for row in self._grid]
 
     def winning_line(
@@ -65,10 +63,7 @@ class Board:
 def find_winning_line(
     board: List[List[str]], row: int, col: int, symbol: str
 ) -> Tuple[Tuple[int, int], ...]:
-    """Kiểm tra >= 5 quân liên tiếp theo 4 hướng đi qua (row, col).
-
-    Chặn hai đầu vẫn tính thắng; trả về tuple tọa độ theo thứ tự liên tiếp.
-    """
+    
     size = len(board)
     if (
         not isinstance(row, int)
