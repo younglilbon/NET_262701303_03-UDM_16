@@ -8,7 +8,6 @@ DEFAULT_TURN_TIME_LIMIT = 30
 
 
 def validate_turn_time_limit(limit: Any) -> int:
-    """Kiểm tra cấu hình thời gian lượt từ chủ phòng: int trong [5, 600], từ chối bool."""
     if (
         not isinstance(limit, int)
         or isinstance(limit, bool)
@@ -30,12 +29,10 @@ class TurnTimer:
             raise ValueError("limit phải là số dương > 0")
         self.limit = float(limit)
         self._clock = clock
-        self._deadline: Optional[float] = None      # khi đang chạy
-        self._paused_left: Optional[float] = None   # khi đang tạm dừng
+        self._deadline: Optional[float] = None      
+        self._paused_left: Optional[float] = None  
 
-    # ---------- điều khiển ----------
     def start(self, seconds: Optional[float] = None) -> None:
-        """Bắt đầu đếm ngược (mặc định = limit). Dùng khi bắt đầu hoặc đổi lượt."""
         duration = self.limit if seconds is None else seconds
         if isinstance(duration, bool) or not isinstance(duration, (int, float)) or duration <= 0:
             raise ValueError("seconds phải là số dương > 0")
@@ -47,18 +44,14 @@ class TurnTimer:
         self._paused_left = None
 
     def pause(self) -> None:
-        """Tạm dừng (vd: người chơi mất kết nối, đang chờ kết nối lại)."""
         if self._deadline is not None:
             self._paused_left = max(0.0, self._deadline - self._clock())
             self._deadline = None
 
     def resume(self) -> None:
-        """Tiếp tục đếm với phần thời gian còn lại trước khi tạm dừng."""
         if self._paused_left is not None:
             self._deadline = self._clock() + self._paused_left
             self._paused_left = None
-
-    # ---------- truy vấn ----------
     @property
     def running(self) -> bool:
         return self._deadline is not None
@@ -75,7 +68,6 @@ class TurnTimer:
         return 0.0
 
     def remaining_seconds(self) -> int:
-        """Số giây còn lại không âm, làm tròn lên để tránh hiện 0 khi vẫn còn phần giây."""
         return math.ceil(self.remaining())
 
     def expired(self) -> bool:

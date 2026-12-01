@@ -13,36 +13,34 @@ class Symbol(str, Enum):
 
 
 class GameStatus(str, Enum):
-    WAITING = "WAITING"    # đã tạo, chưa bắt đầu
-    PLAYING = "PLAYING"    # đang chơi
-    PAUSED = "PAUSED"      # tạm dừng chờ reconnect
-    FINISHED = "FINISHED"  # đã có kết quả
+    WAITING = "WAITING"    
+    PLAYING = "PLAYING"    
+    PAUSED = "PAUSED"     
+    FINISHED = "FINISHED" 
 
 
 class EndReason(str, Enum):
-    FIVE_IN_ROW = "FIVE_IN_ROW"              # đủ >= 5 quân liên tiếp
-    BOARD_FULL = "BOARD_FULL"                # hết ô -> hòa
-    TIMEOUT = "TIMEOUT"                      # hết giờ suy nghĩ -> thua
-    RESIGN = "RESIGN"                        # chủ động rời/đầu hàng
-    DISCONNECT = "DISCONNECT"                # mất kết nối quá hạn (1 người)
-    BOTH_DISCONNECTED = "BOTH_DISCONNECTED"  # cả hai mất kết nối quá hạn -> ABORTED
+    FIVE_IN_ROW = "FIVE_IN_ROW"            
+    BOARD_FULL = "BOARD_FULL"                
+    TIMEOUT = "TIMEOUT"                    
+    RESIGN = "RESIGN"                        
+    DISCONNECT = "DISCONNECT"                
+    BOTH_DISCONNECTED = "BOTH_DISCONNECTED"  
 
 
 class MoveCode(str, Enum):
-    """Mã kết quả kiểm tra nước đi."""
     OK = "OK"
     GAME_NOT_STARTED = "GAME_NOT_STARTED"
     GAME_PAUSED = "GAME_PAUSED"
     GAME_OVER = "GAME_OVER"
-    NOT_A_PLAYER = "NOT_A_PLAYER"      # khán giả / người lạ gửi nước đi
+    NOT_A_PLAYER = "NOT_A_PLAYER"      
     NOT_YOUR_TURN = "NOT_YOUR_TURN"
     OUT_OF_BOUNDS = "OUT_OF_BOUNDS"
     CELL_OCCUPIED = "CELL_OCCUPIED"
-    INVALID_TYPE = "INVALID_TYPE"      # row/col không phải số nguyên (hoặc là bool)
+    INVALID_TYPE = "INVALID_TYPE"      
 
     @property
     def protocol_code(self) -> str:
-        """Mã lỗi chuẩn gửi qua giao thức JSON theo mục 9.3."""
         mapping = {
             MoveCode.GAME_NOT_STARTED: "INVALID_STATE",
             MoveCode.INVALID_TYPE: "INVALID_ARGUMENT",
@@ -53,12 +51,12 @@ class MoveCode(str, Enum):
 
 @dataclass(frozen=True)
 class Move:
-    number: int          # thứ tự nước đi, bắt đầu từ 1
+    number: int         
     row: int
     col: int
     symbol: Symbol
     player_id: str
-    timestamp: float     # time.time()
+    timestamp: float    
 
     def to_dict(self) -> dict:
         return {
@@ -140,12 +138,11 @@ class GameResult:
 
 @dataclass
 class MoveOutcome:
-    """Giá trị trả về của GameEngine.validate_move() và GameEngine.play_move()."""
     ok: bool
     code: MoveCode
     message: str = ""
     move: Optional[Move] = None
-    result: Optional[GameResult] = None   # khác None nếu nước đi này kết thúc trận
+    result: Optional[GameResult] = None 
     next_turn: Optional[Symbol] = None
 
     def to_dict(self) -> dict:
