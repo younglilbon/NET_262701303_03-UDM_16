@@ -145,3 +145,7 @@ Kích hoạt môi trường ảo, sau đó chạy lệnh trên từ thư mục g
 |   6 | Lê Minh Như             | GUI & Testing        | Thiết kế giao diện đăng nhập, sảnh chờ, phòng đấu và bàn cờ; hiển thị trạng thái kết nối; lập và thực hiện kiểm thử chức năng, dữ liệu không hợp lệ và hiệu năng. |
 
 Các thành viên cùng phối hợp tích hợp và kiểm thử toàn hệ thống; mỗi người chịu trách nhiệm kiểm thử, sửa lỗi trong phần việc của mình.
+
+## 10. Chức năng chính
+
+- Link Demo đề tài: https://youtu.be/39Rc_1Ab24Y
