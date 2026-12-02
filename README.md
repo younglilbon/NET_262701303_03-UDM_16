@@ -148,4 +148,4 @@ Các thành viên cùng phối hợp tích hợp và kiểm thử toàn hệ th�
 
 ## 10. Chức năng chính
 
-- Link Demo đề tài: https://youtu.be/39Rc_1Ab24Y
+- Link Demo đề tài: https://www.youtube.com/watch?v=MwIAeguCLT4
